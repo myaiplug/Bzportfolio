@@ -1,0 +1,42 @@
+BRIAN “BZ” JUTZ
+CREATIVE TECHNOLOGIST | AUDIO SOFTWARE & AI WORKFLOWS
+Louisville, Kentucky | Remote opportunities | github.com/myaiplug
+
+PROFESSIONAL SUMMARY
+Self-directed creative technologist and audio software builder with 20+ years of audio-production experience. Develops practical applications and utilities around real production problems, including audio analysis, source separation, creative processing and workflow automation. Combines domain knowledge in audio with hands-on project work using Python, JavaScript, HTML/CSS, Web Audio API, FFmpeg and AI-assisted development workflows.
+
+TECHNICAL TOOLKIT
+Python application workflows; JavaScript; HTML5 / CSS3; Web Audio API; FFmpeg / FFprobe; audio file processing; AI-assisted development; interactive interfaces; audio analysis and visualization; workflow automation; GitHub project workflows; desktop application workflows.
+
+AUDIO DOMAIN EXPERTISE
+Music production; audio editing; critical listening; source separation; loudness and peak analysis; spectral and waveform review; reference comparison; repair workflows; creator workflow design.
+
+SELECTED PRODUCT DEVELOPMENT
+CoProducer | Audio analysis application
+Independent development of an audio-analysis product with a Python 3.11 core and PySide6 desktop interface. Project documentation describes single-file and batch analysis, reference-track comparison, streaming-readiness checks, conservative repair recommendations, and exportable HTML, TXT, JSON and CSV reports. Technical measurements include integrated loudness, true peak, peak/RMS, crest-based dynamics, stereo width, phase correlation, frequency balance and clipping estimates.
+Product: https://myaiplug.github.io/coproducer-web/index.html
+Repository: https://github.com/myaiplug/coproducer
+
+Liminal StemSplit | AI-assisted audio application
+Independent development of a source-separation product. The repository documents a browser-based RoFormer preview and a desktop-oriented product workflow. The browser preview is a separate deployment from the main product site.
+Browser demo: https://liminal-browser-split.vercel.app/
+Product: https://liminal-stemsplit.onrender.com/
+Repository: https://github.com/myaiplug/liminal-stemsplit
+
+ScrewAI | Creative audio application
+Independent browser-based creative audio application focused on chopped-and-screwed processing concepts, with a dedicated interface and supporting visual assets.
+App: https://myaiplug.github.io/ScrewAI-App/
+Repository: https://github.com/myaiplug/ScrewAI-App
+
+NoDAW Labs | Creator software ecosystem
+Independent umbrella for creator-focused audio utilities and software experiments, combining audio engineering knowledge, product prototyping, interface design and workflow automation. Products are at different stages of development.
+Hub: https://nodaw-labs-hub.vercel.app/
+GitHub: https://github.com/myaiplug
+
+WORKING APPROACH
+Starts with a real workflow problem, defines the desired user outcome, prototypes the interaction and evaluates whether the software solves the production task. AI-assisted development is part of the workflow; project descriptions distinguish documented capabilities from features that still require independent validation.
+
+TARGET ROLES
+Creative Technologist; Audio Software Specialist; AI Workflow Specialist; Creative Tools Developer; Applied AI Prototyper; Audio Technology Specialist.
+
+Independent project development and self-directed technical practice. No formal computer-science degree, professional software engineering employment or unverified client engagements are claimed.
