@@ -1,0 +1,35 @@
+BRIAN “BZ” JUTZ
+AUDIO EDITING SPECIALIST | AI AUDIO TRAINER
+Louisville, Kentucky | Remote opportunities | github.com/myaiplug
+
+PROFESSIONAL SUMMARY
+Audio production and editing practitioner with 20+ years of hands-on experience in music production, editing and creator workflows. Combines practical listening judgment with independent development of AI-assisted audio applications and technical quality-control workflows. Able to assess audio for audible artifacts, distortion, clipping, balance, intelligibility, musical coherence and practical usability, then translate findings into clear production feedback.
+
+CORE CAPABILITIES
+Audio editing and production; critical listening and quality assessment; audio cleanup and enhancement workflows; vocal and dialogue editing workflows; AI-assisted audio processing; source separation and stem workflows; loudness and sample-peak analysis; clipping and distortion identification; waveform and spectral review; reference-track comparison; audio workflow automation; technical reporting and documentation.
+
+TECHNICAL TOOLKIT
+Python; FFmpeg / FFprobe; JavaScript; HTML / CSS; Web Audio API; AI-assisted audio applications; desktop audio workflows.
+
+SELECTED PROJECT EXPERIENCE
+CoProducer | Audio analysis and engineering workflow
+Independent product development of an audio-analysis application with a Python 3.11 core and PySide6 desktop interface. Project documentation describes single-file and batch analysis, reference comparison, streaming-readiness checks, conservative repair recommendations, and HTML, TXT, JSON and CSV reports. Metrics include integrated loudness, true peak, peak/RMS, crest-based dynamics, stereo width, phase correlation, frequency balance and clipping estimates.
+Product: https://myaiplug.github.io/coproducer-web/index.html
+Repository: https://github.com/myaiplug/coproducer
+
+Liminal StemSplit | AI-assisted source separation
+Independent development of a stem-separation product. The repository documents a browser-based RoFormer preview workflow and a desktop-oriented product experience for isolating musical elements.
+Browser preview: https://liminal-browser-split.vercel.app/
+Product: https://liminal-stemsplit.onrender.com/
+Repository: https://github.com/myaiplug/liminal-stemsplit
+
+Independent music production | The Beat Mob Collective
+Long-term independent music production and creative collaboration, including original music, production, editing and digital distribution workflows.
+
+PROFESSIONAL APPROACH
+Evaluates technical correctness and creative usefulness separately. A clean waveform or compliant meter reading does not automatically make a mix effective. AI-generated or processed audio must also be judged for artifacts, musical coherence, intelligibility and suitability for the intended use.
+
+TARGET ROLES
+Audio Editing Specialist; AI Audio Trainer; Audio Quality Evaluator; AI Music Evaluation Specialist; Audio Data Annotation Specialist.
+
+This resume describes independent project work and practitioner experience. It does not claim prior employment as an AI trainer, formal audio certification, or unverified client engagements.
